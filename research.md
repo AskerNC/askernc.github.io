@@ -9,7 +9,7 @@ title: Research
 <div class="paper">
   <div class="paper-title">Globalisation and the Gender Gap in Mental Well-Being</div>
   <div class="paper-authors">B. T. Arnarson, A. N. David, B. S. Javorcik and J. R. Munch</div>
-  <div class="paper-venue"><em>Journal of International Economics (published under my (future) married name Asker Nygaard David)</em></div>
+  <div class="paper-venue"><em>Journal of International Economics (published under my married name Asker Nygaard David)</em></div>
   <details>
     <summary>Abstract</summary>
     <p>Working with business partners in distant countries often requires operating outside standardworking hours, potentially harming workers' mental well-being—especially for women balanc-ing professional and family responsibilities. This hypothesis is investigated using matchedemployer-employee data from Denmark merged with information on workers' use of prescrip-tion antidepressants (AD) and firms' import and export transactions. The analysis exploitsvariation within job spells and controls for both unobservable firm-year heterogeneity and forthe average differential in annual AD use among men and women. The results indicate thata decline in the business hour overlap between a Danish firm and its foreign trading partnersleads to an increased AD use among women relative to men. This effect is economicallymeaningful, largest for college-educated workers under 45 and more pronounced for singlemothers. In addition to the gender effect, workers in occupations requiring establishingrelationships with others are more strongly affected than those in other occupations.</p>

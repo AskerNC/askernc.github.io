@@ -5,7 +5,7 @@ title: Home
 
 <div class="home-grid">
   <div>
-    <img src="{{ '/picture/profile.jpg' | relative_url }}" alt="Asker Nygaard Christensen" class="profile-photo">
+    <img src="{{ '/picture/profile.jpg' | relative_url }}" alt="Asker Nygaard David" class="profile-photo">
   </div>
   <div>
 
@@ -22,7 +22,6 @@ In August 2024–May 2025, I visited Michèle Belot at Cornell University.</p>
 </ul>
 
 <div class="profile-links">
-  <a href="https://researchprofiles.ku.dk/da/persons/asker-nygaard-christensen/">Department profile</a>
   <a href="https://orcid.org/0000-0002-5939-1427">ORCID</a>
   <a href="https://github.com/AskerNC">GitHub</a>
 </div>
@@ -31,7 +30,7 @@ In August 2024–May 2025, I visited Michèle Belot at Cornell University.</p>
 </div>
 
 <div class="name-note">
-I am getting married in October 2026, so in order to minimize future confusion, my future publications will be under the name <strong>Asker Nygaard David</strong> (previous name was Asker Nygaard Christensen).
+Before getting married in October 2026 I had the name Asker Nygaard Christensen. Some of my working papers were circulated under this name.
 </div>
 
 <div class="contact-box">
