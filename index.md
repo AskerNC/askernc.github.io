@@ -29,10 +29,6 @@ In August 2024–May 2025, I visited Michèle Belot at Cornell University.</p>
   </div>
 </div>
 
-<div class="name-note">
-Before getting married in October 2026 I had the name Asker Nygaard Christensen. Some of my working papers were circulated under this name.
-</div>
-
 <div class="contact-box">
   <p><strong>Address</strong></p>
   <p>Department of Economics,<br>
@@ -41,4 +37,8 @@ Before getting married in October 2026 I had the name Asker Nygaard Christensen.
   1353 Copenhagen K, Denmark</p>
   <p>Office: 26.1.03, 1st floor</p>
   <p>Email: <a href="mailto:hms467@econ.ku.dk">hms467@econ.ku.dk</a></p>
+</div>
+
+<div class="name-note">
+Before getting married in October 2026 I had the name Asker Nygaard Christensen. Some of my working papers were circulated under this name.
 </div>
